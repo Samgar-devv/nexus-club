@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Компьютеры — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/computers.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="computers.html" class="active">Компьютеры</a></li>
+          <li><a href="prices.html">Цены</a></li>
+          <li><a href="booking.html">Бронирование</a></li>
+          <li><a href="location.html">Как нас найти</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+      <a class="btn btn-primary header-cta" href="booking.html">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Конфигурации -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Компьютеры</span>
+          <h1 class="page-title">Выбери свою зону</h1>
+          <p>Три конфигурации под любые задачи: от комфортных матчей до максимальных настроек и киберспорта.</p>
+        </div>
+        <div class="computer-tools">
+          <input id="computer-search" type="search" placeholder="Поиск компьютера">
+          <div class="computer-filter" aria-label="Фильтр зон">
+            <button class="filter-button active" type="button" data-category="all">Все</button>
+            <button class="filter-button" type="button" data-category="standard">Standard</button>
+            <button class="filter-button" type="button" data-category="pro">Pro</button>
+            <button class="filter-button" type="button" data-category="vip">VIP</button>
+          </div>
+          <select id="computer-sort" aria-label="Сортировка компьютеров">
+            <option value="default">Без сортировки</option>
+            <option value="price-asc">Цена: сначала дешёвые</option>
+            <option value="price-desc">Цена: сначала дорогие</option>
+            <option value="name-asc">Название: А–Я</option>
+          </select>
+        </div>
+        <p id="computer-loading" class="computer-empty" role="status">Загружаем компьютеры...</p>
+        <div id="computer-error" class="form-error" role="alert" hidden></div>
+        <button id="computer-retry" class="btn btn-ghost" type="button" hidden>Повторить загрузку</button>
+        <p id="computer-empty" class="computer-empty" hidden>Ничего не найдено.</p>
+        <div id="computer-list" class="computer-list"></div>
+      </div>
+    </section>
+
+    <!-- 2. Таблица сравнения -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Сравнение конфигураций</h2>
+          <p>Все ключевые характеристики в одной таблице.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead><tr><th>Параметр</th><th>Standard</th><th>Pro</th><th>VIP</th></tr></thead>
+            <tbody>
+              <tr><th>Процессор</th><td>Core i5-13400F</td><td>Core i7-13700F</td><td>Ryzen 7 7800X3D</td></tr>
+              <tr><th>Видеокарта</th><td>RTX 4060</td><td>RTX 4070 Super</td><td>RTX 4080 Super</td></tr>
+              <tr><th>Оперативная память</th><td>16 ГБ</td><td>32 ГБ</td><td>32 ГБ</td></tr>
+              <tr><th>Монитор</th><td>24" · 144 Гц</td><td>27" · 240 Гц</td><td>27" · 360 Гц</td></tr>
+              <tr><th>Накопитель</th><td>1 ТБ SSD</td><td>1 ТБ SSD</td><td>2 ТБ SSD</td></tr>
+              <tr><th>Кресло</th><td>Игровое</td><td>Игровое</td><td>Премиум</td></tr>
+              <tr><th>Гарнитура</th><td>Базовая</td><td>Игровая</td><td>Студийная</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Игры -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Библиотека</span>
+          <h2>Во что можно сыграть</h2>
+          <p>Все популярные игры уже установлены и обновлены.</p>
+        </div>
+        <ul class="chips">
+          <li class="chip">Counter-Strike 2</li><li class="chip">Dota 2</li><li class="chip">Valorant</li><li class="chip">Fortnite</li>
+          <li class="chip">GTA V</li><li class="chip">Apex Legends</li><li class="chip">League of Legends</li><li class="chip">PUBG</li>
+          <li class="chip">EA FC 26</li><li class="chip">Cyberpunk 2077</li><li class="chip">Elden Ring</li><li class="chip">Minecraft</li>
+          <li class="chip">Rocket League</li><li class="chip">Overwatch 2</li><li class="chip">Warzone</li><li class="chip">и ещё 100+</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+          <p>Игровой клуб с мощными ПК, быстрым интернетом и атмосферой для настоящих геймеров.</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+        <div>
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="computers.html">Компьютеры</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="booking.html">Бронирование</a></li>
+            <li><a href="location.html">Как нас найти</a></li>
+            <li><a href="admin.html">Админ-панель</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Алматы, ул. Примерная, 12</li>
+            <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+            <li><a href="mailto:hello@nexus-club.kz">hello@nexus-club.kz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим работы</h4>
+          <ul>
+            <li>Пн–Чт: 10:00–04:00</li>
+            <li>Пт–Вс: круглосуточно</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 NEXUS.CLUB. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

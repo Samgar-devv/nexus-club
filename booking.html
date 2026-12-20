@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Бронирование — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/booking.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="computers.html">Компьютеры</a></li>
+          <li><a href="prices.html">Цены</a></li>
+          <li><a href="booking.html" class="active">Бронирование</a></li>
+          <li><a href="location.html">Как нас найти</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+      <a class="btn btn-primary header-cta" href="booking.html">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Обе секции внутри одной формы, чтобы выбранное место отправлялось вместе с данными -->
+    <form id="booking-form" action="#" method="get" novalidate>
+
+      <!-- 1. Схема зала -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head center">
+            <span class="eyebrow">Бронирование</span>
+            <h1 class="page-title">Выбери место в зале</h1>
+            <p>Нажми на свободный компьютер — он будет отмечен.</p>
+          </div>
+          <div class="hall">
+            <p class="hall-label">— Вход —</p>
+          <div class="seat-row"><span class="seat-row-name">Standard</span><label class="seat"><input type="radio" name="seat" value="A1"><span>A1</span></label><label class="seat"><input type="radio" name="seat" value="A2" disabled><span>A2</span></label><label class="seat"><input type="radio" name="seat" value="A3"><span>A3</span></label><label class="seat"><input type="radio" name="seat" value="A4"><span>A4</span></label><label class="seat"><input type="radio" name="seat" value="A5" disabled><span>A5</span></label><label class="seat"><input type="radio" name="seat" value="A6"><span>A6</span></label></div>
+          <div class="seat-row"><span class="seat-row-name">Standard</span><label class="seat"><input type="radio" name="seat" value="B1"><span>B1</span></label><label class="seat"><input type="radio" name="seat" value="B2"><span>B2</span></label><label class="seat"><input type="radio" name="seat" value="B3" disabled><span>B3</span></label><label class="seat"><input type="radio" name="seat" value="B4" disabled><span>B4</span></label><label class="seat"><input type="radio" name="seat" value="B5"><span>B5</span></label><label class="seat"><input type="radio" name="seat" value="B6"><span>B6</span></label></div>
+          <div class="seat-row"><span class="seat-row-name">Pro</span><label class="seat"><input type="radio" name="seat" value="C1" disabled><span>C1</span></label><label class="seat"><input type="radio" name="seat" value="C2"><span>C2</span></label><label class="seat"><input type="radio" name="seat" value="C3"><span>C3</span></label><label class="seat"><input type="radio" name="seat" value="C4"><span>C4</span></label><label class="seat"><input type="radio" name="seat" value="C5"><span>C5</span></label><label class="seat"><input type="radio" name="seat" value="C6" disabled><span>C6</span></label></div>
+          <div class="seat-row"><span class="seat-row-name">VIP</span><label class="seat vip"><input type="radio" name="seat" value="D1"><span>D1</span></label><label class="seat vip"><input type="radio" name="seat" value="D2" disabled><span>D2</span></label><label class="seat vip"><input type="radio" name="seat" value="D3"><span>D3</span></label><label class="seat vip"><input type="radio" name="seat" value="D4"><span>D4</span></label><label class="seat vip"><input type="radio" name="seat" value="D5"><span>D5</span></label><label class="seat vip"><input type="radio" name="seat" value="D6"><span>D6</span></label></div>
+            <p class="legend">Фиолетовая рамка — VIP · Заливка — выбрано · Пунктир — занято</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Форма -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-head center">
+            <h2>Оформить бронь</h2>
+          </div>
+          <div class="fields">
+            <div class="field"><label for="name">Имя</label><input id="name" name="name" type="text" placeholder="Как к вам обращаться" required></div>
+            <div class="field"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" maxlength="16" placeholder="+7 700 000 00 00" required></div>
+            <div class="field"><label for="date">Дата</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="time">Время начала</label><input id="time" name="time" type="time" value="18:00" required></div>
+            <p id="form-success" class="form-success" role="status"></p>
+            <div class="field full">
+              <label for="pack">Пакет</label>
+              <select id="pack" name="pack">
+                <option>Час — 600 ₸</option>
+                <option>3 часа — 1 500 ₸</option>
+                <option>Ночь (22:00–08:00) — 2 500 ₸</option>
+                <option selected>День (12 часов) — 3 500 ₸</option>
+              </select>
+            </div>
+            <label class="check full"><input type="checkbox" name="student"> Я студент (−20%)</label>
+            <button class="btn btn-primary btn-block full" type="submit">Забронировать</button>
+          </div>
+        </div>
+      </section>
+
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+          <p>Игровой клуб с мощными ПК, быстрым интернетом и атмосферой для настоящих геймеров.</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+        <div>
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="computers.html">Компьютеры</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="booking.html">Бронирование</a></li>
+            <li><a href="location.html">Как нас найти</a></li>
+            <li><a href="admin.html">Админ-панель</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Алматы, ул. Примерная, 12</li>
+            <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+            <li><a href="mailto:hello@nexus-club.kz">hello@nexus-club.kz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим работы</h4>
+          <ul>
+            <li>Пн–Чт: 10:00–04:00</li>
+            <li>Пт–Вс: круглосуточно</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 NEXUS.CLUB. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

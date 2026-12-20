@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Цены — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/prices.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="computers.html">Компьютеры</a></li>
+          <li><a href="prices.html" class="active">Цены</a></li>
+          <li><a href="booking.html">Бронирование</a></li>
+          <li><a href="location.html">Как нас найти</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+      <a class="btn btn-primary header-cta" href="booking.html">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Пакеты -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Цены</span>
+          <h1 class="page-title">Пакеты и тарифы</h1>
+          <p>Чем дольше играешь — тем выгоднее. Цены указаны для зоны Standard.</p>
+        </div>
+
+        <article class="pack-featured">
+          <div>
+            <span class="badge">Самый выгодный</span>
+            <h2>Пакет «День»</h2>
+            <div class="price-big">3 500 ₸ <small>/ 12 часов</small></div>
+            <p>С 10:00 до 22:00 — играй весь день без счётчика.</p>
+          </div>
+          <div>
+            <ul class="checklist">
+              <li>12 часов игры за цену 6 часов</li>
+              <li>Напиток в подарок при бронировании</li>
+              <li>Можно делать перерывы в течение дня</li>
+            </ul>
+            <a class="btn btn-primary" href="booking.html">Забронировать «День»</a>
+          </div>
+        </article>
+
+        <div class="packs">
+          <article class="pack"><h3>Час</h3><span class="price">600 ₸</span><p>Для короткой катки.</p><a class="btn btn-ghost" href="booking.html">Выбрать</a></article>
+          <article class="pack"><h3>3 часа</h3><span class="price">1 500 ₸</span><p>Экономия 300 ₸ по сравнению с почасовой оплатой.</p><a class="btn btn-ghost" href="booking.html">Выбрать</a></article>
+          <article class="pack"><h3>Ночь</h3><span class="price">2 500 ₸</span><p>С 22:00 до 08:00 — для ночных марафонов.</p><a class="btn btn-ghost" href="booking.html">Выбрать</a></article>
+        </div>
+        <p class="note">Зона Pro — ×1,5 к цене, зона VIP — ×2,3. Студентам −20%.</p>
+      </div>
+    </section>
+
+    <!-- 2. Шаги -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head center">
+          <h2>Как это работает</h2>
+          <p>Четыре простых шага от сайта до игры.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="num">1</span><h3>Выбери место</h3><p>Открой схему зала и отметь свободный ПК.</p></li>
+          <li class="step"><span class="num">2</span><h3>Выбери пакет</h3><p>Час, 3 часа, ночь или целый день.</p></li>
+          <li class="step"><span class="num">3</span><h3>Подтверди бронь</h3><p>Оставь имя и телефон — мы закрепим место.</p></li>
+          <li class="step"><span class="num">4</span><h3>Приходи и играй</h3><p>Назови имя администратору и садись за ПК.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. FAQ -->
+    <section class="section">
+      <div class="container faq">
+        <div class="faq-intro">
+          <span class="eyebrow">FAQ</span>
+          <h2>Частые вопросы</h2>
+          <p>Не нашли ответ? Позвоните: <a href="tel:+77001234567">+7 700 123 45 67</a></p>
+        </div>
+        <div class="faq-list">
+          <details open><summary>Как долго держится бронь?</summary><p>Бронь действует 15 минут после выбранного времени. Если опаздываете — позвоните, и мы подождём.</p></details>
+          <details><summary>Можно ли продлить игру?</summary><p>Да, если соседнее время свободно. Доплата считается по тарифу зоны.</p></details>
+          <details><summary>Есть ли скидки?</summary><p>Студентам скидка 20% по студенческому билету. Для команд от пяти человек — особые условия.</p></details>
+          <details><summary>Как оплатить?</summary><p>На месте: наличными, картой или через Kaspi QR.</p></details>
+          <details><summary>Можно ли приходить с детьми?</summary><p>Гостям младше 16 лет вход до 21:00. Ночные пакеты — только с 18 лет.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+          <p>Игровой клуб с мощными ПК, быстрым интернетом и атмосферой для настоящих геймеров.</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+        <div>
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="computers.html">Компьютеры</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="booking.html">Бронирование</a></li>
+            <li><a href="location.html">Как нас найти</a></li>
+            <li><a href="admin.html">Админ-панель</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Алматы, ул. Примерная, 12</li>
+            <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+            <li><a href="mailto:hello@nexus-club.kz">hello@nexus-club.kz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим работы</h4>
+          <ul>
+            <li>Пн–Чт: 10:00–04:00</li>
+            <li>Пт–Вс: круглосуточно</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 NEXUS.CLUB. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

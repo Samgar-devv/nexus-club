@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/admin.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html">На сайт</a></li>
+          <li><a href="computers.html">Компьютеры</a></li>
+          <li><a href="admin.html" class="active">Админ-панель</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Управление клубом</span>
+          <h1 class="page-title">Админ-панель</h1>
+          <p>Добавляйте компьютеры и просматривайте сохранённые бронирования.</p>
+        </div>
+
+        <section class="admin-section">
+          <h2>Добавить компьютер</h2>
+          <form id="item-form" class="fields admin-form">
+            <div class="field">
+              <label for="item-name">Название</label>
+              <input id="item-name" name="name" maxlength="60" required>
+            </div>
+            <div class="field">
+              <label for="item-category">Зона</label>
+              <select id="item-category" name="category" required>
+                <option value="standard">Standard</option>
+                <option value="pro">Pro</option>
+                <option value="vip">VIP</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="item-price">Цена за час (₸)</label>
+              <input id="item-price" name="price" type="number" min="1" max="100000" step="1" required>
+            </div>
+            <div class="field">
+              <label for="item-cpu">Процессор</label>
+              <input id="item-cpu" name="cpu" maxlength="80" required>
+            </div>
+            <div class="field">
+              <label for="item-gpu">Видеокарта</label>
+              <input id="item-gpu" name="gpu" maxlength="80" required>
+            </div>
+            <div class="field">
+              <label for="item-monitor">Монитор</label>
+              <input id="item-monitor" name="monitor" maxlength="80" required>
+            </div>
+            <button class="btn btn-primary full" type="submit">Добавить компьютер</button>
+            <p id="item-status" class="admin-status full" role="status"></p>
+          </form>
+        </section>
+
+        <section class="admin-section">
+          <h2>Компьютеры в каталоге</h2>
+          <p id="items-status" class="admin-status" role="status">Загружаем компьютеры...</p>
+          <div id="admin-items" class="admin-items"></div>
+        </section>
+
+        <section class="admin-section">
+          <h2>Бронирования</h2>
+          <p id="requests-status" class="admin-status" role="status">Загружаем бронирования...</p>
+          <div class="table-wrap">
+            <table class="compare requests-table">
+              <thead>
+                <tr>
+                  <th>Имя</th>
+                  <th>Телефон</th>
+                  <th>Дата и время</th>
+                  <th>Место</th>
+                  <th>Пакет</th>
+                  <th>Студент</th>
+                </tr>
+              </thead>
+              <tbody id="admin-requests"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="copyright">NEXUS.CLUB · Учебный проект</p>
+    </div>
+  </footer>
+</body>
+</html>

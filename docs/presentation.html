@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS.CLUB — Final Project</title>
+  <style>
+    @page {
+      size: 13.333in 7.5in;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      color: #f1f0fa;
+      background: #0b0b14;
+      font: 20px/1.5 Arial, sans-serif;
+    }
+
+    .slide {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 13.333in;
+      height: 7.5in;
+      padding: 0.85in 1.1in;
+      overflow: hidden;
+      background: radial-gradient(circle at 85% 15%, #30205d 0, #14141f 42%, #0b0b14 100%);
+      page-break-after: always;
+      break-after: page;
+    }
+
+    .slide:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+
+    .label {
+      margin-bottom: 18px;
+      color: #a78bfa;
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2 {
+      margin: 0 0 22px;
+      font-size: 48px;
+      line-height: 1.1;
+    }
+
+    h1 {
+      font-size: 74px;
+    }
+
+    h1 span,
+    strong {
+      color: #a78bfa;
+    }
+
+    p {
+      max-width: 930px;
+      margin: 0 0 18px;
+      color: #c4c3d2;
+    }
+
+    ul {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px 48px;
+      max-width: 1050px;
+      margin: 12px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      padding: 16px 20px;
+      background: #171724;
+      border: 1px solid #34334b;
+      border-radius: 12px;
+    }
+
+    .flow {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      margin: 24px 0;
+      color: #a78bfa;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .flow span {
+      padding: 18px 24px;
+      color: #f1f0fa;
+      background: #171724;
+      border: 1px solid #514277;
+      border-radius: 12px;
+    }
+
+    .footer {
+      position: absolute;
+      right: 1.1in;
+      bottom: 0.45in;
+      color: #77768b;
+      font-size: 14px;
+    }
+
+    @media print {
+      html,
+      body {
+        width: 13.333in;
+        background: #0b0b14;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="slide">
+    <span class="label">Final Assessment · Individual Project</span>
+    <h1>NEXUS<span>.</span>CLUB</h1>
+    <p>A website for a gaming club in Almaty.</p>
+    <p>Website · Express server · PostgreSQL database</p>
+    <span class="footer">1 / 5</span>
+  </section>
+
+  <section class="slide">
+    <span class="label">Project idea</span>
+    <h2>Choose a computer and book a seat</h2>
+    <p>The website helps visitors check gaming zones, compare prices and send a booking request online.</p>
+    <ul>
+      <li><strong>Computer catalog:</strong> specifications and hourly prices.</li>
+      <li><strong>Search:</strong> find a computer by its details.</li>
+      <li><strong>Booking:</strong> select a seat, date, time and package.</li>
+      <li><strong>Club information:</strong> prices, FAQ and location.</li>
+    </ul>
+    <span class="footer">2 / 5</span>
+  </section>
+
+  <section class="slide">
+    <span class="label">Website features</span>
+    <h2>Pages and user actions</h2>
+    <ul>
+      <li>Home, computers, prices, booking and location pages.</li>
+      <li>Responsive menu and a theme saved in the browser.</li>
+      <li>Catalog search, zone filters and price or name sorting.</li>
+      <li>Phone validation; the booking date starts at today.</li>
+      <li>Loading and error messages when the catalog is unavailable.</li>
+      <li>An admin page to manage computers and view bookings.</li>
+    </ul>
+    <span class="footer">3 / 5</span>
+  </section>
+
+  <section class="slide">
+    <span class="label">Server and database</span>
+    <h2>How the parts work together</h2>
+    <div class="flow">
+      <span>Browser<br>HTML + JS</span>
+      →
+      <span>Node.js<br>Express API</span>
+      →
+      <span>PostgreSQL<br>pg</span>
+    </div>
+    <ul>
+      <li><strong>items:</strong> computer names, zones, prices and specifications.</li>
+      <li><strong>requests:</strong> contact and booking details.</li>
+      <li>Five API routes read and change the database.</li>
+      <li>Server-side validation and SQL parameters such as `$1` help handle input safely.</li>
+    </ul>
+    <span class="footer">4 / 5</span>
+  </section>
+
+  <section class="slide">
+    <span class="label">Result and demo</span>
+    <h2>Data is saved in PostgreSQL</h2>
+    <ul>
+      <li>The seed script adds 10 example computers.</li>
+      <li>Bookings and catalog changes remain after a server restart.</li>
+      <li>The admin page can add or remove a computer and list bookings.</li>
+      <li>Demo: open the catalog → make a booking → show it in the admin page.</li>
+    </ul>
+    <p style="margin-top: 28px"><strong>To run:</strong> PostgreSQL → `npm.cmd install` → `npm.cmd start` → localhost:3000</p>
+    <span class="footer">5 / 5</span>
+  </section>
+</body>
+</html>

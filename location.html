@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Как нас найти — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="computers.html">Компьютеры</a></li>
+          <li><a href="prices.html">Цены</a></li>
+          <li><a href="booking.html">Бронирование</a></li>
+          <li><a href="location.html" class="active">Как нас найти</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+      <a class="btn btn-primary header-cta" href="booking.html">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Карта + карточка -->
+    <section class="map-block">
+      <div class="container">
+        <div class="map-card">
+          <span class="eyebrow">Локация</span>
+          <h1 class="page-title">Мы здесь</h1>
+          <dl>
+            <div><dt>Адрес</dt><dd>г. Алматы, ул. Примерная, 12</dd></div>
+            <div><dt>Телефон</dt><dd><a href="tel:+77001234567">+7 700 123 45 67</a></dd></div>
+            <div><dt>Часы работы</dt><dd>Пн–Чт 10:00–04:00<br>Пт–Вс круглосуточно</dd></div>
+          </dl>
+          <a class="btn btn-primary btn-block" href="booking.html">Забронировать место</a>
+        </div>
+      </div>
+      <iframe title="Карта: расположение клуба" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=76.92%2C43.23%2C76.97%2C43.26&amp;layer=mapnik&amp;marker=43.2445%2C76.9455"></iframe>
+    </section>
+
+    <!-- 2. Как добраться -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">Маршрут</span>
+          <h2>Как добраться</h2>
+          <p>Мы рядом с остановкой и станцией метро.</p>
+        </div>
+        <div class="timeline">
+          <article class="tl-item"><h3>На метро</h3><p>Станция «Центральная», выход 2. Затем 5 минут пешком вдоль улицы Примерной до дома 12.</p></article>
+          <article class="tl-item"><h3>На автобусе</h3><p>Автобусы 12, 32 и 63 до остановки «Площадь». Клуб в соседнем здании.</p></article>
+          <article class="tl-item"><h3>На машине</h3><p>Бесплатная парковка во дворе — 20 мест. Въезд со стороны улицы Образцовой.</p></article>
+          <article class="tl-item"><h3>В клубе</h3><p>Вход со двора, второй этаж. Администратор встретит у стойки и проводит к месту.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+          <p>Игровой клуб с мощными ПК, быстрым интернетом и атмосферой для настоящих геймеров.</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+        <div>
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="computers.html">Компьютеры</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="booking.html">Бронирование</a></li>
+            <li><a href="location.html">Как нас найти</a></li>
+            <li><a href="admin.html">Админ-панель</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Алматы, ул. Примерная, 12</li>
+            <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+            <li><a href="mailto:hello@nexus-club.kz">hello@nexus-club.kz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим работы</h4>
+          <ul>
+            <li>Пн–Чт: 10:00–04:00</li>
+            <li>Пт–Вс: круглосуточно</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 NEXUS.CLUB. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>

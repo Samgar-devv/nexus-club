@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — NEXUS.CLUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/common.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+
+      <button id="burger" class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">☰</button>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="index.html" class="active">Главная</a></li>
+          <li><a href="computers.html">Компьютеры</a></li>
+          <li><a href="prices.html">Цены</a></li>
+          <li><a href="booking.html">Бронирование</a></li>
+          <li><a href="location.html">Как нас найти</a></li>
+        </ul>
+      </nav>
+      <button id="theme-button" class="theme-button" type="button">Тёмная тема</button>
+      <a class="btn btn-primary header-cta" href="booking.html">Забронировать</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <span class="eyebrow">Игровой клуб · Алматы</span>
+      <h1>Играй на <span>максимуме</span></h1>
+      <p>Топовое железо, интернет 1 Гбит/с и удобное бронирование. Приходи один или с командой — место уже ждёт тебя.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="booking.html">Забронировать место</a>
+        <a class="btn btn-ghost" href="computers.html">Смотреть компьютеры</a>
+      </div>
+      <ul class="hero-meta">
+        <li>RTX 40-й серии</li>
+        <li>Интернет 1 Гбит/с</li>
+        <li>Бар в зале</li>
+        <li>Пт–Вс круглосуточно</li>
+      </ul>
+    </section>
+
+    <!-- 2. Статистика -->
+    <section class="section">
+      <div class="container">
+        <div class="stats">
+          <div class="stat"><strong>24</strong><span>игровых места</span></div>
+          <div class="stat"><strong>360 Гц</strong><span>мониторы в VIP</span></div>
+          <div class="stat"><strong>1 Гбит/с</strong><span>скорость сети</span></div>
+          <div class="stat"><strong>24/7</strong><span>по выходным</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. О клубе -->
+    <section class="section section-alt">
+      <div class="container about">
+        <div>
+          <span class="eyebrow">О клубе</span>
+          <h2>Место, где играют всерьёз</h2>
+          <p>NEXUS.CLUB — это пространство для тех, кто любит игры: от казуальных вечеров до турнирной подготовки. Мы следим за железом, чистотой и комфортом, чтобы ты думал только о победе.</p>
+          <ul class="checklist">
+            <li>Актуальные видеокарты и быстрые мониторы</li>
+            <li>Три зоны на выбор: Standard, Pro и VIP</li>
+            <li>Бар с напитками и снеками прямо в зале</li>
+            <li>Скидка студентам по студенческому билету</li>
+          </ul>
+        </div>
+        <div class="about-tiles">
+          <article class="tile"><h3>🖥️ Мощные ПК</h3><p>RTX 40-й серии и процессоры нового поколения.</p></article>
+          <article class="tile"><h3>🌐 Быстрая сеть</h3><p>Низкий пинг и стабильное соединение.</p></article>
+          <article class="tile"><h3>🎧 Периферия</h3><p>Игровые мыши, клавиатуры и гарнитуры.</p></article>
+          <article class="tile"><h3>🍕 Бар</h3><p>Напитки и закуски, не вставая из-за ПК.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. События -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">События</span>
+          <h2>Турниры и вечера</h2>
+          <p>Листайте вправо — ближайшие события клуба.</p>
+        </div>
+        <div class="rail">
+          <article class="rail-card"><span class="day">Пятница · 20:00</span><h3>Вечер CS2</h3><p>Командный турнир 5x5 для любого уровня.</p><span class="prize">Приз: 50 000 ₸</span></article>
+          <article class="rail-card"><span class="day">Суббота · 18:00</span><h3>Dota 2 Cup</h3><p>Кубок клуба, сетка на выбывание.</p><span class="prize">Приз: 100 000 ₸</span></article>
+          <article class="rail-card"><span class="day">Суббота · 23:00</span><h3>Ночь FC 26</h3><p>Турнир по футбольному симулятору 1 на 1.</p><span class="prize">Приз: 30 000 ₸</span></article>
+          <article class="rail-card"><span class="day">Вторник · весь день</span><h3>Студенческий день</h3><p>Скидка 20% на любой пакет по студенческому.</p><span class="prize">−20% на пакеты</span></article>
+          <article class="rail-card"><span class="day">Воскресенье · 16:00</span><h3>Valorant Open</h3><p>Открытый турнир для новичков и ветеранов.</p><span class="prize">Приз: 60 000 ₸</span></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">NEXUS<span>.</span>CLUB</a>
+          <p>Игровой клуб с мощными ПК, быстрым интернетом и атмосферой для настоящих геймеров.</p>
+          <div class="socials">
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">Discord</a>
+          </div>
+        </div>
+        <div>
+          <h4>Страницы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="computers.html">Компьютеры</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="booking.html">Бронирование</a></li>
+            <li><a href="location.html">Как нас найти</a></li>
+            <li><a href="admin.html">Админ-панель</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li>г. Алматы, ул. Примерная, 12</li>
+            <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+            <li><a href="mailto:hello@nexus-club.kz">hello@nexus-club.kz</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим работы</h4>
+          <ul>
+            <li>Пн–Чт: 10:00–04:00</li>
+            <li>Пт–Вс: круглосуточно</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 NEXUS.CLUB. Все права защищены.</p>
+    </div>
+  </footer>
+</body>
+</html>
